@@ -1,0 +1,40 @@
+title: Don Rolih
+url: "https://donrolih.com"
+baseurl: ""
+
+markdown: kramdown
+
+github_username: donrolih
+orcid_id: 0009-0006-2644-5835
+google_scholar_id: jESkGAEAAAAJ
+email: don.rolih@ijs.si
+#ins_logo: "./bits-logo.png"
+
+tracking_id: #
+
+footer: yes
+footer_url: "https://github.com/ankitsultana"
+footer_text: "Page design by Ankit Sultana"
+
+exclude:
+  - CLAUDE.md
+  - README.md
+  - LICENSE
+  - _cv
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+sass:
+    style: compressed
+    sass_dir: _sass
+
+nav:
+ - name: "About"
+   link: "/"
+ - name: "Publications"
+   link: "/publications/"
+ # - name: "Blog"      # hidden until there are posts
+ #   link: "/blog"
+ - name: "Resume"
+   link: "/resume.pdf"
