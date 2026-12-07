@@ -28,7 +28,9 @@ There are no tests or linters. `_site/` is build output — never edit it (there
 
 ## Publications page conventions
 
-`publications/index.md` is hand-written Markdown grouped by year (newest first). Each entry: bold title, author list, a `·`-separated link line (journal/arXiv · PDF · Supporting Data (Zenodo)), then an italicized one-paragraph abstract. Local PDFs are stored at `publications/assets/papers/<year>/<YYYY-MM-DD>-<slug>/<firstauthor><year>_<slug>_<venue>.pdf`; theses under `publications/assets/theses/`.
+`publications/index.md` is hand-written Markdown grouped by year (newest first). The year and order are by **first arXiv submission date**, not journal publication date.
+
+Papers are numbered globally, newest = highest, as one reversed ordered list per year heading. The theme draws `[n]` labels with a CSS counter (`_sass/typography.scss`), so each year's list ends with an IAL like `{: reversed="reversed" style="counter-reset: list N"}` where N = (highest number in that list) + 1. Adding a paper means bumping N on every list above and including the year it lands in. Each entry: bold title, author list, a `·`-separated link line (journal/arXiv · PDF · Supporting Data (Zenodo)), then an italicized one-paragraph abstract. Local PDFs are stored at `publications/assets/papers/<year>/<YYYY-MM-DD>-<slug>/<firstauthor><year>_<slug>_<venue>.pdf`; theses under `publications/assets/theses/`.
 
 ## Known loose ends
 
