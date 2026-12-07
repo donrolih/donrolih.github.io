@@ -16,6 +16,15 @@ footer: yes
 footer_url: "https://github.com/ankitsultana"
 footer_text: "Page design by Ankit Sultana"
 
+exclude:
+  - CLAUDE.md
+  - README.md
+  - LICENSE
+  - _cv
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
 sass:
     style: compressed
     sass_dir: _sass
@@ -25,7 +34,7 @@ nav:
    link: "/"
  - name: "Publications"
    link: "/publications/"
- - name: "Blog"
-   link: "/blog"
+ # - name: "Blog"      # hidden until there are posts
+ #   link: "/blog"
  - name: "Resume"
    link: "/resume.pdf"

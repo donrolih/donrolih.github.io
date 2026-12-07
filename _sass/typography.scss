@@ -48,6 +48,8 @@
         margin: -10px 0 0 15px;
         float: right;
         border-radius: 50%;
+        object-fit: cover;
+        object-position: center 35%;
         p & {
             padding: 0;
             margin: 0;

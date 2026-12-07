@@ -15,7 +15,7 @@ bundle exec jekyll serve --drafts   # also render posts in _drafts/
 bundle exec jekyll build       # build into _site/
 ```
 
-There are no tests or linters. `_site/` is build output — never edit it (there is no `.gitignore` yet, so avoid committing it).
+There are no tests or linters. `_site/` is build output (git-ignored) — never edit it.
 
 ## Structure
 
@@ -32,7 +32,11 @@ There are no tests or linters. `_site/` is build output — never edit it (there
 
 Papers are numbered globally, newest = highest, as one reversed ordered list per year heading. The theme draws `[n]` labels with a CSS counter (`_sass/typography.scss`), so each year's list ends with an IAL like `{: reversed="reversed" style="counter-reset: list N"}` where N = (highest number in that list) + 1. Adding a paper means bumping N on every list above and including the year it lands in. Each entry: bold title, author list, a `·`-separated link line (journal/arXiv · PDF · Supporting Data (Zenodo)), then an italicized one-paragraph abstract. Local PDFs are stored at `publications/assets/papers/<year>/<YYYY-MM-DD>-<slug>/<firstauthor><year>_<slug>_<venue>.pdf`; theses under `publications/assets/theses/`.
 
+## Assets
+
+- `profile.jpg` — About-page photo. Strip EXIF/GPS metadata from any photo before adding it (iPhone photos carry location).
+- `resume.pdf` — built from `_cv/cv.tex` (moderncv, bundled class files; `_cv/` is not published by Jekyll). Rebuild with `cd _cv && latexmk -pdf cv.tex && cp cv.pdf ../resume.pdf`. It began as a copy of the Humboldt application CV (iCloud `FundingApplications/2026-09-humboldt-fellowship/humboldt-cv/`) but is now maintained separately here — don't copy over it from there.
+
 ## Known loose ends
 
-- `index.md` references `sherlock.jpg` (template placeholder, file not present) and has placeholder Lorem ipsum text.
-- Nav links to `resume.pdf`, which does not exist in the repo yet.
+- `index.md` still has placeholder Lorem ipsum text and empty sections.

@@ -5,3 +5,11 @@ _site/
 .bundle/
 vendor/
 .DS_Store
+
+# LaTeX build output for the CV (the published copy is resume.pdf)
+_cv/*.aux
+_cv/*.fdb_latexmk
+_cv/*.fls
+_cv/*.log
+_cv/*.out
+_cv/*.pdf
