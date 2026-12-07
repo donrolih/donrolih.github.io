@@ -1,0 +1,36 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Overview
+
+Personal academic website for Don Rolih (physics PhD student, University of Ljubljana / Jožef Stefan Institute), served via GitHub Pages at donrolih.com. It is a Jekyll site based on the "Researcher" theme by Ankit Sultana (a fork, not a `remote_theme`); `README.md` is the upstream theme's README, not project docs.
+
+## Commands
+
+```sh
+bundle install                 # install github-pages gem set (matches GitHub Pages' Jekyll version)
+bundle exec jekyll serve       # local dev server at http://localhost:4000 with auto-rebuild
+bundle exec jekyll serve --drafts   # also render posts in _drafts/
+bundle exec jekyll build       # build into _site/
+```
+
+There are no tests or linters. `_site/` is build output — never edit it (there is no `.gitignore` yet, so avoid committing it).
+
+## Structure
+
+- `_config.yml` — site title, nav bar entries (`nav:`), and social IDs (`github_username`, `orcid_id`, `google_scholar_id`, `email`) that the layout turns into header icons/links. Changes here require restarting `jekyll serve`.
+- `_layouts/default.html` — the single page shell: navbar, social SVG icons, footer, and KaTeX auto-render (`$...$` inline, `$$...$$` display math works in any page/post). The nav entry named exactly `"Resume"` opens in a new tab.
+- `_layouts/post.html` — wraps `default`; renders title and date for blog posts.
+- `_sass/` + `css/main.scss` — styles; `main.scss` just imports `_style.scss`. Accent color lives in `_sass/vars.scss`.
+- Pages: `index.md` (About, at `/`), `blog.md` (lists `site.posts`), `publications/index.md`.
+- Blog posts go in `_posts/YYYY-MM-DD-slug.md` with `layout: post` and a `title`; drafts in `_drafts/`. `_org/` is ignored by Jekyll (underscore prefix) and appears to be for source notes.
+
+## Publications page conventions
+
+`publications/index.md` is hand-written Markdown grouped by year (newest first). Each entry: bold title, author list, a `·`-separated link line (journal/arXiv · PDF · Supporting Data (Zenodo)), then an italicized one-paragraph abstract. Local PDFs are stored at `publications/assets/papers/<year>/<YYYY-MM-DD>-<slug>/<firstauthor><year>_<slug>_<venue>.pdf`; theses under `publications/assets/theses/`.
+
+## Known loose ends
+
+- `index.md` references `sherlock.jpg` (template placeholder, file not present) and has placeholder Lorem ipsum text.
+- Nav links to `resume.pdf`, which does not exist in the repo yet.
