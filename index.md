@@ -8,9 +8,14 @@ layout: default
 
 I defended my PhD in physics at the Faculty of Mathematics and Physics, University of Ljubljana, Slovenia, in December 2026. During my doctorate I was a Young Researcher at the Jožef Stefan Institute, Ljubljana, Slovenia.
 
-- **Dec 2026** — PhD in Physics, University of Ljubljana
+### Positions
+
 - **Oct 2022 – Dec 2026** — Young Researcher, Jožef Stefan Institute, Ljubljana
 - **Sep 2024 – Dec 2024** — Predoctoral Researcher, Center for Computational Quantum Physics, Flatiron Institute, New York City
+
+### Education
+
+- **Dec 2026** — PhD in Physics, University of Ljubljana
 - **2022** — MSc in Physics, University of Ljubljana
 
 {% comment %}
