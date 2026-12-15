@@ -1,60 +1,29 @@
-# Researcher
+# donrolih.com
 
-### [Demo Website](http://ankitsultana.com/researcher)
+Source of my personal academic website, **[donrolih.com](https://donrolih.com)**: about, publications and CV.
 
-A clean, single column, monospace resume template built for jekyll
+Built with [Jekyll](https://jekyllrb.com/) and served by GitHub Pages from the `main` branch.
 
-### Installation
+## Contents
 
-Simply fork the repository and edit away.
+- `index.md` — About page
+- `publications/` — publication list and PDFs
+- `_cv/` — LaTeX source of the CV, built to `resume.pdf`
+- `_layouts/`, `_sass/`, `css/` — page layout and styles
 
-#### Installation via remote themes
+## Local preview
 
-* Just setting `remote_theme: ankitsultana/researcher@gem` in `_config.yml` should work. Although in that case, I am not sure how
-you would build your site locally for testing. If you know how, open up an issue and let me know.
-* For more info, [refer this](https://blog.github.com/2017-11-29-use-any-theme-with-github-pages/).
-
-### Customization
-
-* You can edit the `.md` (markdown) files as you see fit. You can also add some other markdown file, say `foo.md` in the root directory of the repository. It will then be accessible like so `{{ url of your website }}/foo`.
-
-* You can of course remove `contact.md` if you don't want it
-
-* To set the heading, edit the `title` variable in `_config.yml`
-
-* To edit the `links` mentioned on the navigation bar, you can edit `_config.yml`. For example:
-
-```
-nav:
- - name: "About"
-   link: "/researcher/"
- - name: "Resume"
-   link: "resume.pdf"
- - name: "Contact"
-   link: "contact"
+```sh
+bundle install
+bundle exec jekyll serve      # http://localhost:4000
 ```
 
-* You can change the accent (color of hyperlinks) by editing the `accent` variable in `_sass/vars.scss`
+## Rebuilding the CV
 
-* You can setup google analytics, by setting `tracking_id` in `_config.yml`
-
-* To add a profile picture, make sure to give the image tag the class `profile-picture`. In other words,do it like so:
-
-```html
-<img class="profile-picture" src="sherlock.jpg">
+```sh
+cd _cv && latexmk -pdf cv.tex && cp cv.pdf ../resume.pdf
 ```
 
-* You can remove/customize the footer as you like by setting the
-appropriate variables in `_config.yml`
+## Credits
 
-* (New in v1.2.0) You can add institute logo at the top, by setting `ins_logo` in `_config.yml`. If you want
-to adjust the logo's size, try setting `max-height` in `#ins-logo` in file `./_sass/_style.scss` to the desired
-value
-
-![Institute Logo Image Sample](https://github.com/ankitsultana/assets/raw/master/ins-logo-sample.png)
-
-**Note:** Customizing the accent color might cause merge conflicts if you later try to merge from `bk2dcradle/researcher` to fetch updates/patches etc. (applicable only if you have forked).
-
-### License
-
-[GNU GPL v3](https://github.com/bk2dcradle/researcher/blob/gh-pages/LICENSE)
+The design is based on the [Researcher](https://github.com/ankitsultana/researcher) Jekyll theme by Ankit Sultana, licensed under the [GNU GPL v3](LICENSE). The CV uses the [moderncv](https://ctan.org/pkg/moderncv) LaTeX class.

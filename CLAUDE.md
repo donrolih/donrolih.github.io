@@ -4,7 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Personal academic website for Don Rolih (physics PhD student, University of Ljubljana / Jožef Stefan Institute), served via GitHub Pages at donrolih.com. It is a Jekyll site based on the "Researcher" theme by Ankit Sultana (a fork, not a `remote_theme`); `README.md` is the upstream theme's README, not project docs.
+Personal academic website for Don Rolih (PhD in physics, University of Ljubljana, defended Dec 2026; formerly Young Researcher at the Jožef Stefan Institute), served via GitHub Pages at donrolih.com from `main`. It is a Jekyll site based on the "Researcher" theme by Ankit Sultana (a fork, not a `remote_theme`). `README.md` is the public repo description on GitHub; keep it in sync when the workflow changes, and keep the theme's GPL credit in it.
+
+`_config.yml` has an `exclude:` list (CLAUDE.md, README.md, LICENSE, `_cv`, Gemfiles) so repo-only files aren't served on the site. Add new repo-only files there. Because a custom `exclude` can replace Jekyll's defaults, keep the Gemfile entries.
 
 ## Commands
 
